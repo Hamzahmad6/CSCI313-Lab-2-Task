@@ -11,5 +11,3 @@ jobs:
         steps:
             - name: welcome
               run: echo "Hello World"
-
-
