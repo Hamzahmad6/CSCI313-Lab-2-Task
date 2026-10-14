@@ -1,0 +1,15 @@
+name: Simple CI/CD Demo
+
+on:
+    push:
+        branches:
+            main
+
+jobs:
+    job1:
+        runs-on: ubuntu-latest
+        steps:
+            - name: welcome
+              run: echo "Hello World"
+
+
